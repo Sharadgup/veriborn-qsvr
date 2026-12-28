@@ -15,7 +15,7 @@
 
 ### 1. Poisoning Resilience & Clean-Drift Opportunity Cost
 
-![figures/fig1_attack_and_clean_drift.png]
+!([figures/fig1_attack_and_clean_drift.png])
 
 
 *Figure 1: (A) Accuracy during active poisoning attacks across three 50,000-step × 30-seed scenarios (1.5M events each) under strict single-pass compute (`ep=1`). (B) Clean-drift opportunity-cost check with 0% poisoning, showing `0.0` false rollbacks and only a `-0.54%` delta vs. unconstrained `TunedSGD`.*
