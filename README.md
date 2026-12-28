@@ -15,25 +15,27 @@
 
 ### 1. Poisoning Resilience & Clean-Drift Opportunity Cost
 
-[figures/fig1_attack_and_clean_drift.png]
+![Figure 1](figures/fig1_attack_and_clean_drift.png)
+
+
 
 *Figure 1: (A) Accuracy during active poisoning attacks across three 50,000-step × 30-seed scenarios (1.5M events each) under strict single-pass compute (`ep=1`). (B) Clean-drift opportunity-cost check with 0% poisoning, showing `0.0` false rollbacks and only a `-0.54%` delta vs. unconstrained `TunedSGD`.*
 
 ### 2. Hardware Efficiency, SRAM Footprint & Oracle Economy
 
-[figures/fig2_hardware_and_oracle_efficiency.png]
+![Figure 2](figures/fig2_hardware_and_oracle_efficiency.png)
 
 *Figure 2: (A) Single-core C++17 throughput (`1.67M – 3.37M events/s`). (B) FLOPs per event relative to `TunedSGD` (`0.98×` on SEA and `0.99×` on Hyperplane because `SHIELD_FROZEN` skips poisoned gradient updates). (C) Exact active fixed-arena SRAM footprint. (D) Actual oracle budget used (`0.05% – 0.21%`), well below the `1.00%` ceiling.*
 
 ### 3. Dual Near-OOD + Far-OOD Ablation
 
-[figures/fig3_dual_ood_ablation.png]
+![Figure 3](figures/fig3_dual_ood_ablation.png)
 
 *Figure 3: `DualMahalanobisOOD` combines Relative Mahalanobis (Near-OOD) and Marginal Mahalanobis (Far-OOD) via ID-calibrated z-scores across 30 unseen test seeds, eliminating the single-metric trade-off seen in VeriBORN v1.0.*
 
 ### 4. Overall Accuracy & Equal-Compute Ablation (`ep=1` vs. `ep=3`)
 
-[figures/fig4_overall_and_compute_ablation.png]
+![Figure 4](figures/fig4_overall_and_compute_ablation.png)
 
 *Figure 4: Overall accuracy over 50,000 steps per scenario. Single-pass `ep=1` matches multi-pass `ep=3` within `±0.26%`, confirming performance comes from verified quarantine/rollback rather than extra gradient compute.*
 
