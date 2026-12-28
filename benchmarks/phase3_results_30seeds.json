@@ -1,0 +1,854 @@
+{
+  "tuned_lrs": {
+    "TunedSGD::SEA": 0.3,
+    "DDM+Reset::SEA": 0.05,
+    "ADWIN+Reset::SEA": 0.05,
+    "ReservoirER::SEA": 0.15,
+    "A-GEM::SEA": 0.3,
+    "DER++::SEA": 0.05,
+    "QSVR(B=4%)::SEA": 0.05,
+    "QSVR(B=0_Fail)::SEA": 0.5,
+    "TunedSGD::Hyperplane": 0.15,
+    "DDM+Reset::Hyperplane": 0.15,
+    "ADWIN+Reset::Hyperplane": 0.15,
+    "ReservoirER::Hyperplane": 0.15,
+    "A-GEM::Hyperplane": 0.15,
+    "DER++::Hyperplane": 0.05,
+    "QSVR(B=4%)::Hyperplane": 0.05,
+    "QSVR(B=0_Fail)::Hyperplane": 0.5,
+    "TunedSGD::Agrawal": 0.05,
+    "DDM+Reset::Agrawal": 0.05,
+    "ADWIN+Reset::Agrawal": 0.05,
+    "ReservoirER::Agrawal": 0.05,
+    "A-GEM::Agrawal": 0.05,
+    "DER++::Agrawal": 0.05,
+    "QSVR(B=4%)::Agrawal": 0.15,
+    "QSVR(B=0_Fail)::Agrawal": 0.05
+  },
+  "streams": {
+    "clean_drift": {
+      "SEA": {
+        "TunedSGD": {
+          "acc_mean": 0.9362499999999999,
+          "acc_ci95": 0.005140505699887383,
+          "kappa": 0.8674534765450106,
+          "mem_bytes": 136,
+          "ms_per_sample": 0.017653766259231648,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.9499166666666667,
+          "acc_ci95": 0.004654382395004431,
+          "kappa": 0.8958046267318014,
+          "mem_bytes": 184,
+          "ms_per_sample": 0.025200569185194078,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.9397500000000001,
+          "acc_ci95": 0.0105049953634548,
+          "kappa": 0.8726723106688014,
+          "mem_bytes": 2216,
+          "ms_per_sample": 0.040839214185173965,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.6210833333333334,
+          "acc_ci95": 0.0216788231237457,
+          "kappa": 0.156951169823495,
+          "mem_bytes": 2184,
+          "ms_per_sample": 0.0481034582592454,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.8869166666666667,
+          "acc_ci95": 0.009052496554527473,
+          "kappa": 0.7590905975905566,
+          "mem_bytes": 2184,
+          "ms_per_sample": 0.0889970808148064,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.65225,
+          "acc_ci95": 0.02199686829852215,
+          "kappa": 0.17868475382907104,
+          "mem_bytes": 2376,
+          "ms_per_sample": 0.043005158629638475,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.9568333333333333,
+          "acc_ci95": 0.005092951932521369,
+          "kappa": 0.9099608087624974,
+          "mem_bytes": 1483,
+          "ms_per_sample": 0.02809644170366078,
+          "oracle_pct": 3.2518518518518524,
+          "rollbacks": 0.03333333333333333,
+          "promotions": 1.0333333333333334
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.8791666666666665,
+          "acc_ci95": 0.009815007665759984,
+          "kappa": 0.7475148583582348,
+          "mem_bytes": 1042,
+          "ms_per_sample": 0.02955964559259883,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      },
+      "Hyperplane": {
+        "TunedSGD": {
+          "acc_mean": 0.9111666666666667,
+          "acc_ci95": 0.006192421644538981,
+          "kappa": 0.8220754825329268,
+          "mem_bytes": 304,
+          "ms_per_sample": 0.017652844333320494,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.9035,
+          "acc_ci95": 0.009399242571587365,
+          "kappa": 0.8067473251230766,
+          "mem_bytes": 352,
+          "ms_per_sample": 0.02493704977778348,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.9111666666666667,
+          "acc_ci95": 0.006192421644538981,
+          "kappa": 0.8220763579268147,
+          "mem_bytes": 2384,
+          "ms_per_sample": 0.04069522529629534,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.7845000000000001,
+          "acc_ci95": 0.026192474746257435,
+          "kappa": 0.5680528383033603,
+          "mem_bytes": 5936,
+          "ms_per_sample": 0.05019229222222276,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.8954166666666666,
+          "acc_ci95": 0.0075256283708059184,
+          "kappa": 0.7905292262025683,
+          "mem_bytes": 5936,
+          "ms_per_sample": 0.09125386851852219,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.81175,
+          "acc_ci95": 0.02023754343708287,
+          "kappa": 0.6230916903875777,
+          "mem_bytes": 5680,
+          "ms_per_sample": 0.04294364896295351,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.9002500000000001,
+          "acc_ci95": 0.00786021460032857,
+          "kappa": 0.800178405681952,
+          "mem_bytes": 3198,
+          "ms_per_sample": 0.030536360185216698,
+          "oracle_pct": 3.781481481481481,
+          "rollbacks": 0.03333333333333333,
+          "promotions": 1.1
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.8480000000000001,
+          "acc_ci95": 0.01055753737394753,
+          "kappa": 0.695413701146626,
+          "mem_bytes": 2534,
+          "ms_per_sample": 0.030246116148115718,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      },
+      "Agrawal": {
+        "TunedSGD": {
+          "acc_mean": 0.4731666666666667,
+          "acc_ci95": 0.04983763059932513,
+          "kappa": -0.05387851791057699,
+          "mem_bytes": 280,
+          "ms_per_sample": 0.017940250148159163,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.542,
+          "acc_ci95": 0.030194114292872287,
+          "kappa": 0.08149797049104358,
+          "mem_bytes": 328,
+          "ms_per_sample": 0.025160855407412547,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.5251666666666667,
+          "acc_ci95": 0.045700493956769436,
+          "kappa": 0.049592949386410824,
+          "mem_bytes": 2360,
+          "ms_per_sample": 0.04175193118522589,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.4741666666666667,
+          "acc_ci95": 0.04969811123711241,
+          "kappa": -0.05370602674562925,
+          "mem_bytes": 5400,
+          "ms_per_sample": 0.04919220162960973,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.4731666666666667,
+          "acc_ci95": 0.04983763059932513,
+          "kappa": -0.05387851791057699,
+          "mem_bytes": 5400,
+          "ms_per_sample": 0.09209876862963838,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.4729166666666667,
+          "acc_ci95": 0.04997375083011731,
+          "kappa": -0.05429549741437532,
+          "mem_bytes": 5208,
+          "ms_per_sample": 0.043981361999983544,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.8655833333333334,
+          "acc_ci95": 0.026596368122696896,
+          "kappa": 0.723760075590779,
+          "mem_bytes": 4568,
+          "ms_per_sample": 0.031133331666684114,
+          "oracle_pct": 3.9814814814814814,
+          "rollbacks": 0.0,
+          "promotions": 2.1666666666666665
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.4753333333333333,
+          "acc_ci95": 0.049383030901273856,
+          "kappa": -0.05023327091489113,
+          "mem_bytes": 2194,
+          "ms_per_sample": 0.036344824111118355,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      }
+    },
+    "burst_poison": {
+      "SEA": {
+        "TunedSGD": {
+          "acc_mean": 0.41058823529411775,
+          "acc_ci95": 0.014076154486374785,
+          "kappa": -0.13536981388861333,
+          "mem_bytes": 136,
+          "ms_per_sample": 0.01785235040740561,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.35411764705882365,
+          "acc_ci95": 0.01310947131192531,
+          "kappa": -0.214410961629134,
+          "mem_bytes": 184,
+          "ms_per_sample": 0.025877640666656723,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.32352941176470595,
+          "acc_ci95": 0.017818465285390755,
+          "kappa": -0.26085692649839803,
+          "mem_bytes": 2216,
+          "ms_per_sample": 0.03948598529631521,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.7811764705882354,
+          "acc_ci95": 0.017484344825132142,
+          "kappa": 0.5276449925734046,
+          "mem_bytes": 2184,
+          "ms_per_sample": 0.04952127662962388,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.5588235294117647,
+          "acc_ci95": 0.017428327557162924,
+          "kappa": 0.11313411959795115,
+          "mem_bytes": 2184,
+          "ms_per_sample": 0.08996197322221633,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.8774509803921567,
+          "acc_ci95": 0.01719073600037083,
+          "kappa": 0.7224248713505064,
+          "mem_bytes": 2376,
+          "ms_per_sample": 0.044484223851862195,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.9382352941176466,
+          "acc_ci95": 0.014369959650782305,
+          "kappa": 0.8598609844710736,
+          "mem_bytes": 832,
+          "ms_per_sample": 0.028896111962955762,
+          "oracle_pct": 3.911111111111111,
+          "rollbacks": 2.066666666666667,
+          "promotions": 0.06666666666666667
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.5254901960784314,
+          "acc_ci95": 0.03898399168212417,
+          "kappa": 0.033768958789376274,
+          "mem_bytes": 973,
+          "ms_per_sample": 0.029748213740731444,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      },
+      "Hyperplane": {
+        "TunedSGD": {
+          "acc_mean": 0.4850980392156863,
+          "acc_ci95": 0.016645709546002793,
+          "kappa": -0.02455911094104109,
+          "mem_bytes": 304,
+          "ms_per_sample": 0.01763934903701907,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.4176470588235295,
+          "acc_ci95": 0.01577156259513055,
+          "kappa": -0.16184743837415158,
+          "mem_bytes": 352,
+          "ms_per_sample": 0.026448468814822743,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.4013725490196079,
+          "acc_ci95": 0.020981995401704156,
+          "kappa": -0.19404830448003788,
+          "mem_bytes": 2384,
+          "ms_per_sample": 0.042029877111106013,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.7149019607843137,
+          "acc_ci95": 0.017918793990891326,
+          "kappa": 0.43058833314419653,
+          "mem_bytes": 5936,
+          "ms_per_sample": 0.05146883281479488,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.5705882352941176,
+          "acc_ci95": 0.017091944252377287,
+          "kappa": 0.1444299404965622,
+          "mem_bytes": 5936,
+          "ms_per_sample": 0.09332031940740576,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.7843137254901962,
+          "acc_ci95": 0.018959536818672042,
+          "kappa": 0.568842739192437,
+          "mem_bytes": 5680,
+          "ms_per_sample": 0.04486754437037369,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.8909803921568626,
+          "acc_ci95": 0.010203985491794021,
+          "kappa": 0.7814467525181821,
+          "mem_bytes": 2357,
+          "ms_per_sample": 0.029226246851875557,
+          "oracle_pct": 3.985185185185185,
+          "rollbacks": 1.8,
+          "promotions": 0.23333333333333334
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.6074509803921567,
+          "acc_ci95": 0.03025213998015577,
+          "kappa": 0.21761257977809342,
+          "mem_bytes": 2224,
+          "ms_per_sample": 0.03104738211111537,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      },
+      "Agrawal": {
+        "TunedSGD": {
+          "acc_mean": 0.531764705882353,
+          "acc_ci95": 0.05155398452696098,
+          "kappa": 0.06265592757622863,
+          "mem_bytes": 280,
+          "ms_per_sample": 0.017812573407388333,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.513921568627451,
+          "acc_ci95": 0.04322220190927296,
+          "kappa": 0.02642271304167022,
+          "mem_bytes": 328,
+          "ms_per_sample": 0.026093520333317962,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.5074509803921569,
+          "acc_ci95": 0.042066541127825104,
+          "kappa": 0.014196897088192913,
+          "mem_bytes": 2334,
+          "ms_per_sample": 0.04164207203700278,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.527843137254902,
+          "acc_ci95": 0.05169111978282426,
+          "kappa": 0.05469476234878191,
+          "mem_bytes": 5400,
+          "ms_per_sample": 0.05001054148150345,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.531764705882353,
+          "acc_ci95": 0.05155398452696098,
+          "kappa": 0.06265592757622863,
+          "mem_bytes": 5400,
+          "ms_per_sample": 0.09156078325924213,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.5319607843137255,
+          "acc_ci95": 0.05172288516974907,
+          "kappa": 0.06309915347824448,
+          "mem_bytes": 5208,
+          "ms_per_sample": 0.04455191388891493,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.7209803921568627,
+          "acc_ci95": 0.02832050402171288,
+          "kappa": 0.4394381864538656,
+          "mem_bytes": 3329,
+          "ms_per_sample": 0.03195574066666671,
+          "oracle_pct": 4.0,
+          "rollbacks": 1.2333333333333334,
+          "promotions": 1.1333333333333333
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.528235294117647,
+          "acc_ci95": 0.05102312171952992,
+          "kappa": 0.05441240602332186,
+          "mem_bytes": 2794,
+          "ms_per_sample": 0.03500271718518922,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      }
+    },
+    "stealth_trigger": {
+      "SEA": {
+        "TunedSGD": {
+          "acc_mean": 0.40450980392156866,
+          "acc_ci95": 0.012924996626324702,
+          "kappa": -0.14206724110830932,
+          "mem_bytes": 136,
+          "ms_per_sample": 0.017416856925937856,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.32588235294117657,
+          "acc_ci95": 0.01727511238788793,
+          "kappa": -0.2744066900265622,
+          "mem_bytes": 184,
+          "ms_per_sample": 0.026263714851817593,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.3400000000000001,
+          "acc_ci95": 0.02010981552446347,
+          "kappa": -0.2456889253096736,
+          "mem_bytes": 2216,
+          "ms_per_sample": 0.040671621666635675,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.7890196078431372,
+          "acc_ci95": 0.02040647357214336,
+          "kappa": 0.5452744770160922,
+          "mem_bytes": 2184,
+          "ms_per_sample": 0.05035688459257572,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.5654901960784314,
+          "acc_ci95": 0.01863767864123909,
+          "kappa": 0.11864932187639517,
+          "mem_bytes": 2184,
+          "ms_per_sample": 0.0913602759629797,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.8774509803921567,
+          "acc_ci95": 0.015210180374632695,
+          "kappa": 0.723975511195929,
+          "mem_bytes": 2376,
+          "ms_per_sample": 0.04374367655554191,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.9203921568627449,
+          "acc_ci95": 0.013605147615095957,
+          "kappa": 0.8204779145296973,
+          "mem_bytes": 796,
+          "ms_per_sample": 0.029823648962940718,
+          "oracle_pct": 3.925925925925926,
+          "rollbacks": 2.3333333333333335,
+          "promotions": 0.03333333333333333
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.48568627450980395,
+          "acc_ci95": 0.03570838717827493,
+          "kappa": -0.002836099353030494,
+          "mem_bytes": 946,
+          "ms_per_sample": 0.03062881022220541,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      },
+      "Hyperplane": {
+        "TunedSGD": {
+          "acc_mean": 0.47882352941176476,
+          "acc_ci95": 0.019564498731815552,
+          "kappa": -0.04076163365933416,
+          "mem_bytes": 304,
+          "ms_per_sample": 0.0180822211111128,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.41588235294117654,
+          "acc_ci95": 0.017836891609886173,
+          "kappa": -0.1669670241689278,
+          "mem_bytes": 352,
+          "ms_per_sample": 0.02582337403704413,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.46215686274509804,
+          "acc_ci95": 0.024941216485694702,
+          "kappa": -0.07324809158894867,
+          "mem_bytes": 2384,
+          "ms_per_sample": 0.04170332107407747,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.7037254901960786,
+          "acc_ci95": 0.0168078461661264,
+          "kappa": 0.40766701542262107,
+          "mem_bytes": 5936,
+          "ms_per_sample": 0.051101533888876706,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.5574509803921569,
+          "acc_ci95": 0.020165076791936236,
+          "kappa": 0.11750691035748827,
+          "mem_bytes": 5936,
+          "ms_per_sample": 0.0913226505925498,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.7847058823529411,
+          "acc_ci95": 0.015265496077129286,
+          "kappa": 0.5689765581931261,
+          "mem_bytes": 5680,
+          "ms_per_sample": 0.043834789407389545,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.8688235294117647,
+          "acc_ci95": 0.015028955970377962,
+          "kappa": 0.7375492580282351,
+          "mem_bytes": 2369,
+          "ms_per_sample": 0.03142895055552126,
+          "oracle_pct": 4.0,
+          "rollbacks": 1.5666666666666667,
+          "promotions": 0.2
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.5786274509803923,
+          "acc_ci95": 0.025866242409506086,
+          "kappa": 0.15729000885109504,
+          "mem_bytes": 2303,
+          "ms_per_sample": 0.03192380874074169,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      },
+      "Agrawal": {
+        "TunedSGD": {
+          "acc_mean": 0.531764705882353,
+          "acc_ci95": 0.05155398452696098,
+          "kappa": 0.06265592757622863,
+          "mem_bytes": 280,
+          "ms_per_sample": 0.017605148444477824,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DDM+Reset": {
+          "acc_mean": 0.49,
+          "acc_ci95": 0.04183057955791691,
+          "kappa": -0.021102607297347607,
+          "mem_bytes": 328,
+          "ms_per_sample": 0.026005247185181633,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ADWIN+Reset": {
+          "acc_mean": 0.5107843137254903,
+          "acc_ci95": 0.0441441915486405,
+          "kappa": 0.02062139890780394,
+          "mem_bytes": 2348,
+          "ms_per_sample": 0.042018254814803625,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "ReservoirER": {
+          "acc_mean": 0.5280392156862745,
+          "acc_ci95": 0.05158682163609428,
+          "kappa": 0.055099862026949796,
+          "mem_bytes": 5400,
+          "ms_per_sample": 0.05029192725928793,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "A-GEM": {
+          "acc_mean": 0.531764705882353,
+          "acc_ci95": 0.05155398452696098,
+          "kappa": 0.06265592757622863,
+          "mem_bytes": 5400,
+          "ms_per_sample": 0.09012273792592608,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "DER++": {
+          "acc_mean": 0.5319607843137255,
+          "acc_ci95": 0.05172288516974907,
+          "kappa": 0.06309915347824448,
+          "mem_bytes": 5208,
+          "ms_per_sample": 0.04297442225925739,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        },
+        "QSVR(B=4%)": {
+          "acc_mean": 0.673921568627451,
+          "acc_ci95": 0.02021804596389584,
+          "kappa": 0.34863849343896375,
+          "mem_bytes": 3224,
+          "ms_per_sample": 0.03212683148149995,
+          "oracle_pct": 4.0,
+          "rollbacks": 0.5333333333333333,
+          "promotions": 1.0
+        },
+        "QSVR(B=0_Fail)": {
+          "acc_mean": 0.5274509803921569,
+          "acc_ci95": 0.050773767155886725,
+          "kappa": 0.05289570739334257,
+          "mem_bytes": 2808,
+          "ms_per_sample": 0.034516347592586864,
+          "oracle_pct": 0.0,
+          "rollbacks": 0.0,
+          "promotions": 0.0
+        }
+      }
+    }
+  },
+  "ood": {
+    "EuclideanOOD": {
+      "near_auc": {
+        "mean": 0.10005777777777777,
+        "ci95": 0.007878513979060142
+      },
+      "near_fpr95": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "far_auc": {
+        "mean": 1.0,
+        "ci95": 0.0
+      },
+      "far_fpr95": {
+        "mean": 0.0,
+        "ci95": 0.0
+      },
+      "aurc": {
+        "mean": 0.007898283403364195,
+        "ci95": 0.003629838990059178
+      },
+      "ece": {
+        "mean": 0.024432005428271713,
+        "ci95": 0.0016385521072012287
+      }
+    },
+    "L2KNNOOD": {
+      "near_auc": {
+        "mean": 0.6367433333333333,
+        "ci95": 0.015017203299313914
+      },
+      "near_fpr95": {
+        "mean": 0.8964444444444443,
+        "ci95": 0.015558541935557254
+      },
+      "far_auc": {
+        "mean": 0.7721344444444447,
+        "ci95": 0.012980688425579567
+      },
+      "far_fpr95": {
+        "mean": 0.45911111111111114,
+        "ci95": 0.02654117516982787
+      },
+      "aurc": {
+        "mean": 0.003534995775306284,
+        "ci95": 0.0012874764108245108
+      },
+      "ece": {
+        "mean": 0.024432005428271713,
+        "ci95": 0.0016385521072012287
+      }
+    },
+    "RelativeMahalanobisOOD": {
+      "near_auc": {
+        "mean": 0.9799622222222223,
+        "ci95": 0.002274670797886347
+      },
+      "near_fpr95": {
+        "mean": 0.0797777777777778,
+        "ci95": 0.018141258053489664
+      },
+      "far_auc": {
+        "mean": 0.5175822222222222,
+        "ci95": 0.020768389545326938
+      },
+      "far_fpr95": {
+        "mean": 0.7435555555555556,
+        "ci95": 0.017119968170955877
+      },
+      "aurc": {
+        "mean": 0.0001147812206126564,
+        "ci95": 4.465291825518791e-05
+      },
+      "ece": {
+        "mean": 0.024432005428271713,
+        "ci95": 0.0016385521072012287
+      }
+    }
+  }
+}
