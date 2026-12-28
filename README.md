@@ -2,10 +2,10 @@
 
 **Oracle-Budgeted Verified Rollback for Online Linear Streams Under Concept Drift and Label-Flip Poisoning**
 
-[](#)
-[](#architecture)
-[](#industrial-benchmark-results)
-[](#citation--related-work)
+[[https://img.shields.io/badge/Status-Pre--Registered_Benchmark_Locked-0f766e]](#)
+[[https://img.shields.io/badge/Engine-C%2B%2B17_Zero--Malloc_Arena-0284c7]](#architecture)
+[[https://img.shields.io/badge/Scale-6%2C000%2C000_Events_(50k%C3%9730]-334155)](#industrial-benchmark-results)
+[[https://img.shields.io/badge/Author-Sharad_Gupta-475569]](#citation--related-work)
 
 **VeriBORN v2.2 (`QSVR` — Quarantine, Shadow-Verify, Rollback)** is a reproducible continual-learning framework designed to separate **genuine concept drift** from **adversarial label-flip poisoning** under a strict oracle label budget (`≤ 1%` ceiling, `0.05% – 0.21%` actual usage). It ships with a **zero-malloc C++17 fixed-arena engine** (`6.8 KB – 69.3 KB` active SRAM, `1.67M – 3.37M events/sec` on a single CPU core) alongside a clean Python reference implementation.
 
@@ -15,29 +15,25 @@
 
 ### 1. Poisoning Resilience & Clean-Drift Opportunity Cost
 
-!([figures/fig1_attack_and_clean_drift.png])
-
+[figures/fig1_attack_and_clean_drift.png]
 
 *Figure 1: (A) Accuracy during active poisoning attacks across three 50,000-step × 30-seed scenarios (1.5M events each) under strict single-pass compute (`ep=1`). (B) Clean-drift opportunity-cost check with 0% poisoning, showing `0.0` false rollbacks and only a `-0.54%` delta vs. unconstrained `TunedSGD`.*
 
 ### 2. Hardware Efficiency, SRAM Footprint & Oracle Economy
 
-![figures/fig2_hardware_and_oracle_efficiency.png]
-
+[figures/fig2_hardware_and_oracle_efficiency.png]
 
 *Figure 2: (A) Single-core C++17 throughput (`1.67M – 3.37M events/s`). (B) FLOPs per event relative to `TunedSGD` (`0.98×` on SEA and `0.99×` on Hyperplane because `SHIELD_FROZEN` skips poisoned gradient updates). (C) Exact active fixed-arena SRAM footprint. (D) Actual oracle budget used (`0.05% – 0.21%`), well below the `1.00%` ceiling.*
 
 ### 3. Dual Near-OOD + Far-OOD Ablation
 
-![figures/fig3_dual_ood_ablation.png]
-
+[figures/fig3_dual_ood_ablation.png]
 
 *Figure 3: `DualMahalanobisOOD` combines Relative Mahalanobis (Near-OOD) and Marginal Mahalanobis (Far-OOD) via ID-calibrated z-scores across 30 unseen test seeds, eliminating the single-metric trade-off seen in VeriBORN v1.0.*
 
 ### 4. Overall Accuracy & Equal-Compute Ablation (`ep=1` vs. `ep=3`)
 
-![figures/fig4_overall_and_compute_ablation.png]
-
+[figures/fig4_overall_and_compute_ablation.png]
 
 *Figure 4: Overall accuracy over 50,000 steps per scenario. Single-pass `ep=1` matches multi-pass `ep=3` within `±0.26%`, confirming performance comes from verified quarantine/rollback rather than extra gradient compute.*
 
@@ -174,6 +170,6 @@ python3 tests/test_phase2_sanity.py
 ## Citation & Related Work
 
 - **Author:** Sharad Gupta (AI Engineer & Researcher, ORCID: [`0009-0009-6860-6811`](https://orcid.org/0009-0009-6860-6811))
-- **Paper #1:** *Knowledge vs. Intelligence* — DOI: [10.5281/zenodo.25649298](https://www.google.com/search?q=https%3A%2F%2Fdoi.org%2F10.5281%2Fzenodo.25649298)
+- **Paper #1:** *Knowledge vs. Intelligence* — DOI: [`10.5281/zenodo.25649298`](https://doi.org/10.5281/zenodo.25649298)
 - **Paper #2:** *VeriBORN v1.0* — DOI: [`10.5281/zenodo.25679403`](https://doi.org/10.5281/zenodo.25679403) | GitHub: [`Sharadgup/veriborn-substrate`](https://github.com/Sharadgup/veriborn-substrate)
 - **Research Monograph:** [`sharadgup.github.io/sharad-gupta-research-monograph`](https://sharadgup.github.io/sharad-gupta-research-monograph/)
