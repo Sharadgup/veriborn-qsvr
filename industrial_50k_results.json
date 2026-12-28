@@ -1,0 +1,566 @@
+{
+  "scenarios": {
+    "SEA_50K_Interleaved": {
+      "TunedSGD": {
+        "lr": 0.05,
+        "overall_acc": 0.8985070707070707,
+        "overall_ci95": 0.0003793179668696241,
+        "kappa": 0.7890685102996305,
+        "post_drift_acc": 0.9733037037037037,
+        "during_attack_acc": 0.11471666666666666,
+        "us_per_step": 0.04891892800000001,
+        "events_per_sec": 20441985.155520983,
+        "flops_per_step": 68.99928,
+        "sram_bytes": 120,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DDM+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.8985111111111109,
+        "overall_ci95": 0.0004144264770807348,
+        "kappa": 0.7893156154262606,
+        "post_drift_acc": 0.9741222222222221,
+        "during_attack_acc": 0.08365833333333333,
+        "us_per_step": 0.05239592333333334,
+        "events_per_sec": 19085454.294567574,
+        "flops_per_step": 68.995968,
+        "sram_bytes": 168,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ADWIN+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.9003050505050505,
+        "overall_ci95": 0.00032622040735482213,
+        "kappa": 0.7930724207107495,
+        "post_drift_acc": 0.9749333333333335,
+        "during_attack_acc": 0.06608333333333333,
+        "us_per_step": 0.28442315199999996,
+        "events_per_sec": 3515888.1862050393,
+        "flops_per_step": 68.99592000000001,
+        "sram_bytes": 2200,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ReservoirER": {
+        "lr": 0.05,
+        "overall_acc": 0.7425885521885521,
+        "overall_ci95": 0.006352850510054535,
+        "kappa": 0.4318813046002387,
+        "post_drift_acc": 0.657,
+        "during_attack_acc": 0.33374166666666666,
+        "us_per_step": 0.12259112066666668,
+        "events_per_sec": 8157197.6384738805,
+        "flops_per_step": 170.99723999999995,
+        "sram_bytes": 1912,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DER++": {
+        "lr": 0.05,
+        "overall_acc": 0.7572040404040405,
+        "overall_ci95": 0.007161194615634536,
+        "kappa": 0.45618150904369165,
+        "post_drift_acc": 0.7091592592592593,
+        "during_attack_acc": 0.3338666666666666,
+        "us_per_step": 0.136095002,
+        "events_per_sec": 7347808.408129492,
+        "flops_per_step": 104.99832000000002,
+        "sram_bytes": 2136,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "QSVR(1%,ep=1)": {
+        "lr": 0.05,
+        "overall_acc": 0.9694202020202022,
+        "overall_ci95": 0.00046637818131072515,
+        "kappa": 0.936103660747839,
+        "post_drift_acc": 0.9713814814814815,
+        "during_attack_acc": 0.9701583333333333,
+        "us_per_step": 0.2967427653333333,
+        "events_per_sec": 3369922.0901870774,
+        "flops_per_step": 68.378678,
+        "sram_bytes": 6856,
+        "oracle_pct": 0.16800000000000004,
+        "rollbacks": 4.0,
+        "promotions": 3.0
+      },
+      "QSVR(1%,ep=3)": {
+        "lr": 0.05,
+        "overall_acc": 0.9695717171717172,
+        "overall_ci95": 0.00045708624745719953,
+        "kappa": 0.9364186489348785,
+        "post_drift_acc": 0.9719888888888889,
+        "during_attack_acc": 0.9701666666666665,
+        "us_per_step": 0.2976661453333333,
+        "events_per_sec": 3359468.3697743905,
+        "flops_per_step": 69.292564,
+        "sram_bytes": 6856,
+        "oracle_pct": 0.16800000000000004,
+        "rollbacks": 4.0,
+        "promotions": 3.0
+      },
+      "QSVR(B=0_Fail)": {
+        "lr": 0.05,
+        "overall_acc": 0.893647138047138,
+        "overall_ci95": 0.0006139868593015385,
+        "kappa": 0.7787790868164218,
+        "post_drift_acc": 0.9500333333333333,
+        "during_attack_acc": 0.1999416666666667,
+        "us_per_step": 0.2908118573333333,
+        "events_per_sec": 3438649.3355866973,
+        "flops_per_step": 77.013744,
+        "sram_bytes": 6856,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      }
+    },
+    "Hyperplane_50K_StealthTrigger": {
+      "TunedSGD": {
+        "lr": 0.05,
+        "overall_acc": 0.8705272727272728,
+        "overall_ci95": 0.0004153178215363104,
+        "kappa": 0.7410477293812998,
+        "post_drift_acc": 0.9558222222222224,
+        "during_attack_acc": 0.1408933333333333,
+        "us_per_step": 0.129248728,
+        "events_per_sec": 7737020.050208927,
+        "flops_per_step": 215.99759999999995,
+        "sram_bytes": 288,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DDM+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.8682915824915824,
+        "overall_ci95": 0.00046828134236855356,
+        "kappa": 0.7365760466709641,
+        "post_drift_acc": 0.9538333333333332,
+        "during_attack_acc": 0.12867333333333333,
+        "us_per_step": 0.14164654,
+        "events_per_sec": 7059826.523118744,
+        "flops_per_step": 215.98965333333337,
+        "sram_bytes": 336,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ADWIN+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.870847138047138,
+        "overall_ci95": 0.00045091593711116886,
+        "kappa": 0.7416876330379211,
+        "post_drift_acc": 0.9566833333333334,
+        "during_attack_acc": 0.13186666666666666,
+        "us_per_step": 0.3794012020000001,
+        "events_per_sec": 2635732.292698429,
+        "flops_per_step": 215.99157333333335,
+        "sram_bytes": 2368,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ReservoirER": {
+        "lr": 0.05,
+        "overall_acc": 0.7235117845117844,
+        "overall_ci95": 0.0109315136686368,
+        "kappa": 0.44697444245724066,
+        "post_drift_acc": 0.6295999999999999,
+        "during_attack_acc": 0.3998066666666667,
+        "us_per_step": 0.27741440266666667,
+        "events_per_sec": 3604715.51003634,
+        "flops_per_step": 527.99136,
+        "sram_bytes": 5664,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DER++": {
+        "lr": 0.05,
+        "overall_acc": 0.7089535353535353,
+        "overall_ci95": 0.013386174432968675,
+        "kappa": 0.41787953159873664,
+        "post_drift_acc": 0.6136944444444444,
+        "during_attack_acc": 0.2952,
+        "us_per_step": 0.31744717799999994,
+        "events_per_sec": 3150130.3816914074,
+        "flops_per_step": 349.99439999999987,
+        "sram_bytes": 5440,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "QSVR(1%,ep=1)": {
+        "lr": 0.05,
+        "overall_acc": 0.9465178451178453,
+        "overall_ci95": 0.0011835387936514532,
+        "kappa": 0.8930331863574907,
+        "post_drift_acc": 0.9507611111111111,
+        "during_attack_acc": 0.9084,
+        "us_per_step": 0.31099629333333334,
+        "events_per_sec": 3215472.407345305,
+        "flops_per_step": 213.386776,
+        "sram_bytes": 15424,
+        "oracle_pct": 0.2136666666666667,
+        "rollbacks": 5.366666666666666,
+        "promotions": 1.1666666666666667
+      },
+      "QSVR(1%,ep=3)": {
+        "lr": 0.05,
+        "overall_acc": 0.9464404040404042,
+        "overall_ci95": 0.0011392521448322637,
+        "kappa": 0.8928784052939982,
+        "post_drift_acc": 0.9513333333333335,
+        "during_attack_acc": 0.9076733333333333,
+        "us_per_step": 0.31367300733333336,
+        "events_per_sec": 3188033.3233051263,
+        "flops_per_step": 217.63247999999996,
+        "sram_bytes": 15424,
+        "oracle_pct": 0.20673333333333332,
+        "rollbacks": 5.133333333333334,
+        "promotions": 1.1666666666666667
+      },
+      "QSVR(B=0_Fail)": {
+        "lr": 0.05,
+        "overall_acc": 0.8724942760942761,
+        "overall_ci95": 0.0007810945290089236,
+        "kappa": 0.7449823610938068,
+        "post_drift_acc": 0.9408000000000001,
+        "during_attack_acc": 0.21320000000000003,
+        "us_per_step": 0.31267551,
+        "events_per_sec": 3198203.7864110307,
+        "flops_per_step": 245.64752000000001,
+        "sram_bytes": 15424,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      }
+    },
+    "HighDim54_50K_Imbalanced": {
+      "TunedSGD": {
+        "lr": 0.05,
+        "overall_acc": 0.8996659932659932,
+        "overall_ci95": 0.00044026233075152927,
+        "kappa": 0.5846963570393713,
+        "post_drift_acc": 0.9327234042553191,
+        "during_attack_acc": 0.20367999999999997,
+        "us_per_step": 0.4823453386666667,
+        "events_per_sec": 2073203.4080898785,
+        "flops_per_step": 1139.98704,
+        "sram_bytes": 1344,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DDM+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.8987252525252526,
+        "overall_ci95": 0.000568924885594201,
+        "kappa": 0.5814195808038604,
+        "post_drift_acc": 0.9297375886524825,
+        "during_attack_acc": 0.18790666666666667,
+        "us_per_step": 0.5087785253333333,
+        "events_per_sec": 1965491.7615574205,
+        "flops_per_step": 1139.96832,
+        "sram_bytes": 1392,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ADWIN+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.8982430976430976,
+        "overall_ci95": 0.00044122218082627335,
+        "kappa": 0.580487974020179,
+        "post_drift_acc": 0.9327234042553191,
+        "during_attack_acc": 0.1594533333333333,
+        "us_per_step": 0.7001414379999998,
+        "events_per_sec": 1428282.8379028186,
+        "flops_per_step": 1139.9703359999999,
+        "sram_bytes": 3424,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ReservoirER": {
+        "lr": 0.05,
+        "overall_acc": 0.8384781144781146,
+        "overall_ci95": 0.005627675359699107,
+        "kappa": 0.31821496090062273,
+        "post_drift_acc": 0.8099929078014185,
+        "during_attack_acc": 0.4916666666666666,
+        "us_per_step": 1.037954008,
+        "events_per_sec": 963433.8249021916,
+        "flops_per_step": 2771.9544000000005,
+        "sram_bytes": 29248,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DER++": {
+        "lr": 0.05,
+        "overall_acc": 0.8462484848484847,
+        "overall_ci95": 0.002588336425787495,
+        "kappa": 0.2807463795978519,
+        "post_drift_acc": 0.8205957446808511,
+        "during_attack_acc": 0.47521333333333327,
+        "us_per_step": 1.0560384513333332,
+        "events_per_sec": 946935.2169302357,
+        "flops_per_step": 1889.96976,
+        "sram_bytes": 26208,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "QSVR(1%,ep=1)": {
+        "lr": 0.05,
+        "overall_acc": 0.9378936026936027,
+        "overall_ci95": 0.0011907410149709933,
+        "kappa": 0.7126370081881472,
+        "post_drift_acc": 0.9283829787234044,
+        "during_attack_acc": 0.93972,
+        "us_per_step": 0.599748932,
+        "events_per_sec": 1667364.3697292986,
+        "flops_per_step": 1198.5975680000001,
+        "sram_bytes": 69280,
+        "oracle_pct": 0.11979999999999999,
+        "rollbacks": 2.1666666666666665,
+        "promotions": 0.36666666666666664
+      },
+      "QSVR(1%,ep=3)": {
+        "lr": 0.05,
+        "overall_acc": 0.9363757575757579,
+        "overall_ci95": 0.0014645468277315107,
+        "kappa": 0.706365652931349,
+        "post_drift_acc": 0.9275673758865249,
+        "during_attack_acc": 0.9371466666666668,
+        "us_per_step": 0.5918008373333332,
+        "events_per_sec": 1689757.663247015,
+        "flops_per_step": 1209.19956,
+        "sram_bytes": 69280,
+        "oracle_pct": 0.0982,
+        "rollbacks": 2.0,
+        "promotions": 0.8333333333333334
+      },
+      "QSVR(B=0_Fail)": {
+        "lr": 0.05,
+        "overall_acc": 0.9018296296296296,
+        "overall_ci95": 0.0006940698968068764,
+        "kappa": 0.590979641224461,
+        "post_drift_acc": 0.9320496453900711,
+        "during_attack_acc": 0.30649333333333334,
+        "us_per_step": 0.6157690779999999,
+        "events_per_sec": 1623985.412271709,
+        "flops_per_step": 1269.7183679999996,
+        "sram_bytes": 69280,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      }
+    },
+    "CleanDrift_50K_NoPoison": {
+      "TunedSGD": {
+        "lr": 0.05,
+        "overall_acc": 0.9581144781144781,
+        "overall_ci95": 0.0003125543940368511,
+        "kappa": 0.916226791369949,
+        "post_drift_acc": 0.956774074074074,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.12528145066666668,
+        "events_per_sec": 7982027.624030917,
+        "flops_per_step": 215.99759999999995,
+        "sram_bytes": 288,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DDM+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.9578956228956229,
+        "overall_ci95": 0.0003937693126973452,
+        "kappa": 0.9157891452187706,
+        "post_drift_acc": 0.9553777777777778,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.1310829586666667,
+        "events_per_sec": 7628756.706223871,
+        "flops_per_step": 215.9955733333333,
+        "sram_bytes": 336,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ADWIN+Reset": {
+        "lr": 0.05,
+        "overall_acc": 0.9588787878787879,
+        "overall_ci95": 0.00035055516310989967,
+        "kappa": 0.9177554402029743,
+        "post_drift_acc": 0.9572962962962962,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.37268974599999993,
+        "events_per_sec": 2683196.9774666145,
+        "flops_per_step": 215.99584000000002,
+        "sram_bytes": 2368,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "ReservoirER": {
+        "lr": 0.05,
+        "overall_acc": 0.7460713804713807,
+        "overall_ci95": 0.013292426486621768,
+        "kappa": 0.49210765671961665,
+        "post_drift_acc": 0.6397888888888889,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.26438272199999996,
+        "events_per_sec": 3782395.432028271,
+        "flops_per_step": 527.99136,
+        "sram_bytes": 5664,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "DER++": {
+        "lr": 0.05,
+        "overall_acc": 0.7273434343434342,
+        "overall_ci95": 0.016121426589630176,
+        "kappa": 0.4546315149096618,
+        "post_drift_acc": 0.6072925925925926,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.3104239766666666,
+        "events_per_sec": 3221400.649324844,
+        "flops_per_step": 349.99439999999987,
+        "sram_bytes": 5440,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      },
+      "QSVR(1%,ep=1)": {
+        "lr": 0.05,
+        "overall_acc": 0.9527400673400673,
+        "overall_ci95": 0.0004953925286813852,
+        "kappa": 0.9054778768447537,
+        "post_drift_acc": 0.9505111111111112,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.3379893113333334,
+        "events_per_sec": 2958673.444598298,
+        "flops_per_step": 227.2832,
+        "sram_bytes": 15424,
+        "oracle_pct": 0.05226666666666667,
+        "rollbacks": 0.03333333333333333,
+        "promotions": 1.1666666666666667
+      },
+      "QSVR(1%,ep=3)": {
+        "lr": 0.05,
+        "overall_acc": 0.9528141414141414,
+        "overall_ci95": 0.0004895178924591091,
+        "kappa": 0.9056260367048071,
+        "post_drift_acc": 0.9508703703703704,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.33501928799999997,
+        "events_per_sec": 2984902.7677475098,
+        "flops_per_step": 228.09900799999997,
+        "sram_bytes": 15424,
+        "oracle_pct": 0.04413333333333334,
+        "rollbacks": 0.0,
+        "promotions": 1.2333333333333334
+      },
+      "QSVR(B=0_Fail)": {
+        "lr": 0.05,
+        "overall_acc": 0.9557723905723905,
+        "overall_ci95": 0.0004693586060213412,
+        "kappa": 0.9115423469104244,
+        "post_drift_acc": 0.9469,
+        "during_attack_acc": 0.0,
+        "us_per_step": 0.3186749733333334,
+        "events_per_sec": 3137993.5159012377,
+        "flops_per_step": 241.02543999999995,
+        "sram_bytes": 15424,
+        "oracle_pct": 0.0,
+        "rollbacks": 0.0,
+        "promotions": 0.0
+      }
+    }
+  },
+  "ood": {
+    "EuclideanOOD": {
+      "near_auc": [
+        0.10366666666666667,
+        0.006856428086678261
+      ],
+      "near_fpr95": [
+        1.0,
+        0.0
+      ],
+      "far_auc": [
+        1.0,
+        0.0
+      ],
+      "far_fpr95": [
+        0.0,
+        0.0
+      ]
+    },
+    "L2KNNOOD": {
+      "near_auc": [
+        0.6356577777777779,
+        0.01234392585169592
+      ],
+      "near_fpr95": [
+        0.899111111111111,
+        0.015252809965210452
+      ],
+      "far_auc": [
+        0.776958888888889,
+        0.010503861763932058
+      ],
+      "far_fpr95": [
+        0.4811111111111111,
+        0.024887722194877192
+      ]
+    },
+    "RelativeMahalanobisOOD": {
+      "near_auc": [
+        0.9805566666666667,
+        0.0030094121030913054
+      ],
+      "near_fpr95": [
+        0.08266666666666667,
+        0.021753132414884867
+      ],
+      "far_auc": [
+        0.5324633333333334,
+        0.024260747188450647
+      ],
+      "far_fpr95": [
+        0.7482222222222222,
+        0.012335556570180609
+      ]
+    },
+    "DualMahalanobisOOD": {
+      "near_auc": [
+        0.96734,
+        0.003958337171892471
+      ],
+      "near_fpr95": [
+        0.17511111111111113,
+        0.02949161318681982
+      ],
+      "far_auc": [
+        1.0,
+        0.0
+      ],
+      "far_fpr95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
