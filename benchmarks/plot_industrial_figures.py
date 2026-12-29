@@ -141,7 +141,7 @@ ax.set_xticks(x4); ax.set_xticklabels(sc_short)
 ax.set_ylim(0, max(q_thr + adw_thr + der_thr) * 1.2)
 ax.legend(fontsize=8.5)
 
-# 2B: FLOPs/event ratio vs TunedSGD (<= 1.0 means LESS compute than plain SGD!)
+# 2B: Model-only FLOPs/event ratio vs TunedSGD (excludes sliding-window detector scans)
 ax = axes[0, 1]
 q_ratio = [scenarios[s]["QSVR(1%,ep=1)"]["flops_per_step"] / scenarios[s]["TunedSGD"]["flops_per_step"] for s in all_scs]
 der_ratio = [scenarios[s]["DER++"]["flops_per_step"] / scenarios[s]["TunedSGD"]["flops_per_step"] for s in all_scs]
@@ -152,8 +152,8 @@ ax.bar(x4 + w, er_ratio, w, label="ReservoirER", color="#f59e0b")
 ax.axhline(1.0, color="#334155", linestyle="--", linewidth=1.2, label="TunedSGD Parity (1.0×)")
 for i, v in enumerate(q_ratio):
     ax.text(i - w, v + 0.06, f"{v:.2f}×", ha="center", fontsize=8, fontweight="bold", color="#0f766e")
-ax.set_ylabel("FLOPs / Event (Relative to TunedSGD)", fontweight="bold")
-ax.set_title("B. Compute Cost Ratio (SHIELD_FROZEN Saves FLOPs)", fontweight="bold")
+ax.set_ylabel("Model-Only FLOPs / Event (vs. TunedSGD)", fontweight="bold")
+ax.set_title("B. Model-Only FLOP Ratio (Excl. Detector Scans)", fontweight="bold")
 ax.set_xticks(x4); ax.set_xticklabels(sc_short)
 ax.set_ylim(0, 2.85)
 ax.legend(fontsize=8)
