@@ -171,7 +171,20 @@ python3 tests/test_phase2_sanity.py
 
 ## Citation & Related Work
 
+- **Paper #3 (This Repository — Preprint):** *Telling Drift from Poisoning: Oracle-Budgeted Verified Rollback for Online Linear Streams* — Concept DOI: [`10.5281/zenodo.25738789`](https://doi.org/10.5281/zenodo.25738789) | v1.0 DOI: [`10.5281/zenodo.25738790`](https://doi.org/10.5281/zenodo.25738790)
 - **Author:** Sharad Gupta (AI Engineer & Researcher, ORCID: [`0009-0009-6860-6811`](https://orcid.org/0009-0009-6860-6811))
-- **Paper #1:** *Knowledge vs. Intelligence* — DOI: [`10.5281/zenodo.25649298`](https://doi.org/10.5281/zenodo.25649298)
 - **Paper #2:** *VeriBORN v1.0* — DOI: [`10.5281/zenodo.25679403`](https://doi.org/10.5281/zenodo.25679403) | GitHub: [`Sharadgup/veriborn-substrate`](https://github.com/Sharadgup/veriborn-substrate)
+- **Paper #1:** *Knowledge vs. Intelligence* — DOI: [`10.5281/zenodo.25649298`](https://doi.org/10.5281/zenodo.25649298)
 - **Research Monograph:** [`sharadgup.github.io/sharad-gupta-research-monograph`](https://sharadgup.github.io/sharad-gupta-research-monograph/)
+
+```bibtex
+@misc{gupta2026veribornqsvr,
+  author       = {Gupta, Sharad},
+  title        = {Telling Drift from Poisoning: Oracle-Budgeted Verified Rollback for Online Linear Streams},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25738789},
+  url          = {[https://doi.org/10.5281/zenodo.25738789](https://doi.org/10.5281/zenodo.25738789)}
+}
+```
