@@ -168,6 +168,9 @@ python3 tests/test_phase2_sanity.py
 ```
 
 ---
+## Limitations & Future Work Note
+- The cause of the −0.54% clean-drift cost is not yet identified; it is left for future work.
+
 
 ## Citation & Related Work
 
